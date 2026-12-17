@@ -7,7 +7,6 @@
 <a href="https://medium.com/@aditi.sikarwar25">Medium</a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/aditi-sikarwar/">LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.kaggle.com/aditisikarwar">Kaggle</a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/aditii_01">LeetCode</a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:aditi.sikarwar25@gmail.com">aditi.sikarwar25@gmail.com</a>
 </p>
 
@@ -17,33 +16,17 @@ my way are reported next to the ones that did.
 
 ## Selected work
 
-<p>
-<a href="https://github.com/aditii010/Custom_int8_kernel-benchmark-fp16-cuBLAS-int8-tensor-core-path"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg"><img alt="INT8 GEMM from scratch: 1.49x faster than FP16 cuBLAS at batch 8 on a Llama-3-8B layer" src="assets/card-int8-light.svg" width="49%"></picture></a>
-<a href="https://github.com/aditii010/WAPT-Workload-Adaptive-Page-Tiering-for-LLM-KV-Cache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wapt-dark.svg"><img alt="WAPT++ KV-cache tiering: 56 percent lower peak fragmentation than 16-token pages on mixed traffic" src="assets/card-wapt-light.svg" width="49%"></picture></a>
-</p>
-<p>
-<a href="https://github.com/aditii010/cuda-md-performance-and-precision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-md-dark.svg"><img alt="Molecular dynamics in CUDA: force step from 1514 ms down to 0.18 ms, validated against OpenMM" src="assets/card-md-light.svg" width="49%"></picture></a>
-<a href="https://github.com/aditii010/orbit-rl-orchestration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.svg"><img alt="ORBIT: Double DQN orchestrator for multi-agent LLMs, 9.3 percent higher return than the best hand-written rule" src="assets/card-orbit-light.svg" width="49%"></picture></a>
-</p>
-<p>
-<a href="https://github.com/aditii010/GPU-Accelerated-Swarm-Intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="GPU swarm simulator: Numba 8.7x faster than NumPy at 1,000 drones" src="assets/card-swarm-light.svg" width="49%"></picture></a>
-<a href="https://medium.com/@aditi.sikarwar25"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-writing-dark.svg"><img alt="Writing: long-form GPU deep-dives on Medium" src="assets/card-writing-light.svg" width="49%"></picture></a>
-</p>
+<a href="https://github.com/aditii010/Custom_int8_kernel-benchmark-fp16-cuBLAS-int8-tensor-core-path"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg"><img alt="INT8 GEMM from scratch: four hand-written CUDA kernels on a Llama-3-8B layer; v4 runs at 1.49 times FP16 cuBLAS speed at batch 8" src="assets/card-int8-light.svg" width="100%"></picture></a>
 
-## Experience
+<a href="https://github.com/aditii010/WAPT-Workload-Adaptive-Page-Tiering-for-LLM-KV-Cache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wapt-dark.svg"><img alt="WAPT++ KV-cache tiering: peak fragmentation 5.6 vs 11.5 percent on short requests and 2.4 vs 5.5 on mixed traffic, against vLLM 16-token pages" src="assets/card-wapt-light.svg" width="100%"></picture></a>
 
-**Visteon**, EdgeAI and research intern, CognitoAI team, Bengaluru. Jul to Sep 2026, returning Jan 2027.<br>
-Inference optimization across DGX, Jetson Orin and Jetson AGX Thor with TensorRT quantization and distillation,
-CARLA-based data generation for autonomous driving, and LLM evaluation pipelines.
+<a href="https://github.com/aditii010/cuda-md-performance-and-precision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-md-dark.svg"><img alt="Molecular dynamics in CUDA: force step 1514 ms naive, 886 ms tiled, 0.18 ms with cell lists at 65,536 particles" src="assets/card-md-light.svg" width="100%"></picture></a>
 
-**AIForJob**, an NVIDIA-funded platform, software developer and AI intern. Apr to Jun 2026.<br>
-Sole builder of a real-time, multi-round AI interview platform (NestJS, WebSockets, MongoDB). Fine-tuned an
-interviewer and an evaluator model from Llama 3.1 8B with QLoRA on 8× A100 80GB, and served the LoRA adapters
-through FastAPI.
+<a href="https://github.com/aditii010/orbit-rl-orchestration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.svg"><img alt="ORBIT: Double DQN mean return 0.189 vs 0.173 for the best hand-written rule, 9.3 percent higher" src="assets/card-orbit-light.svg" width="100%"></picture></a>
 
-**Cywarden Global Services**, AI/ML intern, Mohali. Feb to Mar 2026.<br>
-Layout-aware PDF and DOCX ingestion that cut LLM calls by 70%, and a deterministic MITRE ATT&CK gap analysis with
-a full audit trail.
+<a href="https://github.com/aditii010/GPU-Accelerated-Swarm-Intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="GPU swarm simulator at 1,000 drones: NumPy 33.59 ms, CuPy 4.43 ms, Numba JIT 3.84 ms per tick" src="assets/card-swarm-light.svg" width="100%"></picture></a>
+
+<a href="https://medium.com/@aditi.sikarwar25"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-writing-dark.svg"><img alt="Writing: six GPU deep-dives on Medium, August to November 2026" src="assets/card-writing-light.svg" width="100%"></picture></a>
 
 ## Research
 
@@ -58,6 +41,8 @@ code for the paper. [Code](https://github.com/aditii010/smarthomeXAI)
 
 ## More projects
 
+- [LoRA-PEFT-on-distilgpt2](https://github.com/aditii010/LoRA-PEFT-on-distilgpt2): LoRA fine-tune of distilgpt2 that rewrites blunt support replies politely, training 0.18% of the weights
+- [Fine-tuning-distilbert-with-LoRA-PEFT-](https://github.com/aditii010/Fine-tuning-distilbert-with-LoRA-PEFT-): LoRA on DistilBERT that ranks security alerts by severity, with a 0.7 MB adapter
 - [moe_from_scratch](https://github.com/aditii010/moe_from_scratch): Mixtral-style top-2 mixture-of-experts GPT with Switch load balancing, ST-MoE router z-loss, grouped dispatch and a Triton grouped-GEMM kernel
 - [multi_agent_debate](https://github.com/aditii010/multi_agent_debate): four LLM agents argue a decision out in a LangGraph state machine before a judge rules
 - [TensorTonic-Solutions](https://github.com/aditii010/TensorTonic-Solutions): Verified from-scratch solutions, including 1D and 2D convolution kernels in CUDA
