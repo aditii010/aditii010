@@ -58,14 +58,12 @@ code for the paper. [Code](https://github.com/aditii010/smarthomeXAI)
 
 ## More projects
 
-| | |
-|---|---|
-| [moe_from_scratch](https://github.com/aditii010/moe_from_scratch) | Mixtral-style top-2 mixture-of-experts GPT: Switch load-balancing loss, ST-MoE router z-loss, grouped dispatch and a Triton grouped-GEMM kernel |
-| [TensorTonic-Solutions](https://github.com/aditii010/TensorTonic-Solutions) | Verified from-scratch solutions, including 1D and 2D convolution kernels in CUDA |
-| [PodTutor](https://github.com/aditii010/PodTutor) | Turns a PDF textbook into a two-voice tutoring podcast with RAG question answering, on local models |
-| [NeuroStream](https://github.com/aditii010/NeuroStream--Real-Time-EEG-Signal-Attention-Visualizer-with-Flash-Attention) | Patch transformer for streaming multichannel signals with fused SDPA attention on a T4 |
-| [EDR alert triage](https://github.com/aditii010/ai-in-cybersecurity-edr-log-segregation) | Separates true from false positives in SentinelOne EDR alerts with a leakage-aware ML pipeline |
-| [AdobeHackathon](https://github.com/aditii010/AdobeHackathon) | Heading and outline extraction from PDFs, packaged in Docker |
+- [moe_from_scratch](https://github.com/aditii010/moe_from_scratch): Mixtral-style top-2 mixture-of-experts GPT: Switch load-balancing loss, ST-MoE router z-loss, grouped dispatch and a Triton grouped-GEMM kernel
+- [TensorTonic-Solutions](https://github.com/aditii010/TensorTonic-Solutions): Verified from-scratch solutions, including 1D and 2D convolution kernels in CUDA
+- [PodTutor](https://github.com/aditii010/PodTutor): Turns a PDF textbook into a two-voice tutoring podcast with RAG question answering, on local models
+- [NeuroStream](https://github.com/aditii010/NeuroStream--Real-Time-EEG-Signal-Attention-Visualizer-with-Flash-Attention): Patch transformer for streaming multichannel signals with fused SDPA attention on a T4
+- [EDR alert triage](https://github.com/aditii010/ai-in-cybersecurity-edr-log-segregation): Separates true from false positives in SentinelOne EDR alerts with a leakage-aware ML pipeline
+- [AdobeHackathon](https://github.com/aditii010/AdobeHackathon): Heading and outline extraction from PDFs, packaged in Docker
 
 ## Toolbox
 
