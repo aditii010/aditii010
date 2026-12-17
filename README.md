@@ -16,13 +16,13 @@ my way are reported next to the ones that did.
 
 ## Selected work
 
-<a href="https://github.com/aditii010/Custom_int8_kernel-benchmark-fp16-cuBLAS-int8-tensor-core-path"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg"><img alt="INT8 GEMM from scratch: four hand-written CUDA kernels on a Llama-3-8B layer; v4 runs at 1.49 times FP16 cuBLAS speed at batch 8" src="assets/card-int8-light.svg" width="100%"></picture></a>
+<a href="https://github.com/aditii010/Custom_int8_kernel-benchmark-fp16-cuBLAS-int8-tensor-core-path"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg"><img alt="Beating FP16 cuBLAS with hand-written INT8 kernels: on a Llama-3-8B layer at batch 8, v4 runs at 1.49 times FP16 cuBLAS speed" src="assets/card-int8-light.svg" width="100%"></picture></a>
 
 <a href="https://github.com/aditii010/WAPT-Workload-Adaptive-Page-Tiering-for-LLM-KV-Cache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wapt-dark.svg"><img alt="WAPT++ KV-cache tiering: peak fragmentation 5.6 vs 11.5 percent on short requests and 2.4 vs 5.5 on mixed traffic, against vLLM 16-token pages" src="assets/card-wapt-light.svg" width="100%"></picture></a>
 
 <a href="https://github.com/aditii010/cuda-md-performance-and-precision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-md-dark.svg"><img alt="Molecular dynamics in CUDA: force step 1514 ms naive, 886 ms tiled, 0.18 ms with cell lists at 65,536 particles" src="assets/card-md-light.svg" width="100%"></picture></a>
 
-<a href="https://github.com/aditii010/orbit-rl-orchestration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.svg"><img alt="ORBIT: Double DQN mean return 0.189 vs 0.173 for the best hand-written rule, 9.3 percent higher" src="assets/card-orbit-light.svg" width="100%"></picture></a>
+<a href="https://github.com/aditii010/orbit-rl-orchestration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.svg"><img alt="Deep RL orchestrator for multi-agent LLM systems: Double DQN mean return 0.189 vs 0.173 for the best hand-written rule, 9.3 percent higher" src="assets/card-orbit-light.svg" width="100%"></picture></a>
 
 <a href="https://github.com/aditii010/GPU-Accelerated-Swarm-Intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="GPU swarm simulator at 1,000 drones: NumPy 33.59 ms, CuPy 4.43 ms, Numba JIT 3.84 ms per tick" src="assets/card-swarm-light.svg" width="100%"></picture></a>
 
@@ -58,4 +58,3 @@ code for the paper. [Code](https://github.com/aditii010/smarthomeXAI)
 **Engineering:** Python, C++, FastAPI, NestJS, Docker, Streamlit, pytest<br>
 **Hardware I have run on:** Tesla T4, A100 80GB, DGX, Jetson Orin, Jetson AGX Thor
 
-B.E. Electronics and Computer Engineering, Thapar Institute of Engineering and Technology, 2027.
