@@ -1,31 +1,77 @@
-![logo](https://github.com/aditii010/aditii010/blob/main/Black%20Gold%20Minimalist%20Elegant%20Business%20LinkedIn%20Banner%20(1).png?raw=true)
-<h1 align="center">Hi 👋, I'm Aditi Sikarwar</h1>
-<h3 align="center">Building intelligent systems with AI, Machine Learning, Deep Learning & strong algorithmic foundations</h3>
-<img align="right" alt="coding" width="350" src="https://raw.githubusercontent.com/Potential17/Potential17/master/user%20(2).gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aditii010&label=Profile%20views&color=0e75b6&style=flat" alt="aditii010" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Aditi Sikarwar, GPU and LLM systems engineer. I write the kernels, memory allocators and schedulers that make language models cheaper to run." src="assets/hero-light.svg" width="100%">
+</picture>
 
-- 🌱 I’m currently learning **Machine Learning Specialization- Andrew Ng**
-
-- 📝 I regularly write articles on [https://medium.com/@aditi.sikarwar25](https://medium.com/@aditi.sikarwar25)
-
-- 📫 How to reach me **aditi.sikarwar25@gmail.com**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/aditi-sikarwar/](https://www.linkedin.com/in/aditi-sikarwar/)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aditi-sikarwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aditi-sikarwar" height="30" width="40" /></a>
-<a href="https://kaggle.com/aditisikarwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="aditisikarwar" height="30" width="40" /></a>
-<a href="https://instagram.com/aditii_sikrwr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aditii_sikrwr" height="30" width="40" /></a>
-<a href="https://medium.com/aditi.sikarwar25" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="aditi.sikarwar25" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aditii_01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aditii_01" height="30" width="40" /></a>
+<p>
+<a href="https://medium.com/@aditi.sikarwar25">Medium</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/aditi-sikarwar/">LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.kaggle.com/aditisikarwar">Kaggle</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://leetcode.com/aditii_01">LeetCode</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:aditi.sikarwar25@gmail.com">aditi.sikarwar25@gmail.com</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+I work at the bottom of the AI stack: CUDA and Triton kernels, KV-cache memory, and the serving and training
+systems built on top of them. Every result below links to code you can rerun, and the experiments that did not go
+my way are reported next to the ones that did.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aditii010&show_icons=true&locale=en&layout=compact" alt="aditii010" /></p>
+## Selected work
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aditii010&show_icons=true&locale=en" alt="aditii010" /></p>
+<p>
+<a href="https://github.com/aditii010/Custom_int8_kernel-benchmark-fp16-cuBLAS-int8-tensor-core-path"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg"><img alt="INT8 GEMM from scratch: 1.49x faster than FP16 cuBLAS at batch 8 on a Llama-3-8B layer" src="assets/card-int8-light.svg" width="49%"></picture></a>
+<a href="https://github.com/aditii010/WAPT-Workload-Adaptive-Page-Tiering-for-LLM-KV-Cache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wapt-dark.svg"><img alt="WAPT++ KV-cache tiering: 56 percent lower peak fragmentation than 16-token pages on mixed traffic" src="assets/card-wapt-light.svg" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/aditii010/cuda-md-performance-and-precision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-md-dark.svg"><img alt="Molecular dynamics in CUDA: force step from 1514 ms down to 0.18 ms, validated against OpenMM" src="assets/card-md-light.svg" width="49%"></picture></a>
+<a href="https://github.com/aditii010/orbit-rl-orchestration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.svg"><img alt="ORBIT: Double DQN orchestrator for multi-agent LLMs, 9.3 percent higher return than the best hand-written rule" src="assets/card-orbit-light.svg" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/aditii010/GPU-Accelerated-Swarm-Intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="GPU swarm simulator: Numba 8.7x faster than NumPy at 1,000 drones" src="assets/card-swarm-light.svg" width="49%"></picture></a>
+<a href="https://medium.com/@aditi.sikarwar25"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-writing-dark.svg"><img alt="Writing: long-form GPU deep-dives on Medium" src="assets/card-writing-light.svg" width="49%"></picture></a>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aditii010&" alt="aditii010" /></p>
+## Experience
+
+**Visteon**, EdgeAI and research intern, CognitoAI team, Bengaluru. Jul to Sep 2026, returning Jan 2027.<br>
+Inference optimization across DGX, Jetson Orin and Jetson AGX Thor with TensorRT quantization and distillation,
+CARLA-based data generation for autonomous driving, and LLM evaluation pipelines.
+
+**AIForJob**, an NVIDIA-funded platform, software developer and AI intern. Apr to Jun 2026.<br>
+Sole builder of a real-time, multi-round AI interview platform (NestJS, WebSockets, MongoDB). Fine-tuned an
+interviewer and an evaluator model from Llama 3.1 8B with QLoRA on 8× A100 80GB, and served the LoRA adapters
+through FastAPI.
+
+**Cywarden Global Services**, AI/ML intern, Mohali. Feb to Mar 2026.<br>
+Layout-aware PDF and DOCX ingestion that cut LLM calls by 70%, and a deterministic MITRE ATT&CK gap analysis with
+a full audit trail.
+
+## Research
+
+**WAPT++**, workload-adaptive KV-cache page tiering for LLM serving, with a closed-form bound on internal
+fragmentation. First author. [Code](https://github.com/aditii010/WAPT-Workload-Adaptive-Page-Tiering-for-LLM-KV-Cache)
+
+**Multi-agent reinforcement learning for building demand response**, on what learned controllers actually buy
+and how evaluation protocols can mislead. First author, manuscript.
+
+**smarthomeXAI**, an LLM-driven smart-home framework with an intent firewall and habit-aware reasoning. Companion
+code for the paper. [Code](https://github.com/aditii010/smarthomeXAI)
+
+## More projects
+
+| | |
+|---|---|
+| [moe_from_scratch](https://github.com/aditii010/moe_from_scratch) | Mixtral-style top-2 mixture-of-experts GPT: Switch load-balancing loss, ST-MoE router z-loss, grouped dispatch and a Triton grouped-GEMM kernel |
+| [TensorTonic-Solutions](https://github.com/aditii010/TensorTonic-Solutions) | Verified from-scratch solutions, including 1D and 2D convolution kernels in CUDA |
+| [PodTutor](https://github.com/aditii010/PodTutor) | Turns a PDF textbook into a two-voice tutoring podcast with RAG question answering, on local models |
+| [NeuroStream](https://github.com/aditii010/NeuroStream--Real-Time-EEG-Signal-Attention-Visualizer-with-Flash-Attention) | Patch transformer for streaming multichannel signals with fused SDPA attention on a T4 |
+| [EDR alert triage](https://github.com/aditii010/ai-in-cybersecurity-edr-log-segregation) | Separates true from false positives in SentinelOne EDR alerts with a leakage-aware ML pipeline |
+| [AdobeHackathon](https://github.com/aditii010/AdobeHackathon) | Heading and outline extraction from PDFs, packaged in Docker |
+
+## Toolbox
+
+**GPU:** CUDA C++, Triton, tensor cores (WMMA, dp4a), CuPy, Numba, INT8, INT4 and FP8 quantization<br>
+**LLM systems:** PyTorch, TensorRT, KV-cache paging, QLoRA and LoRA, RAG, multi-agent orchestration<br>
+**Engineering:** Python, C++, FastAPI, NestJS, Docker, Streamlit, pytest<br>
+**Hardware I have run on:** Tesla T4, A100 80GB, DGX, Jetson Orin, Jetson AGX Thor
+
+B.E. Electronics and Computer Engineering, Thapar Institute of Engineering and Technology, 2027.
