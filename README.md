@@ -58,7 +58,8 @@ code for the paper. [Code](https://github.com/aditii010/smarthomeXAI)
 
 ## More projects
 
-- [moe_from_scratch](https://github.com/aditii010/moe_from_scratch): Mixtral-style top-2 mixture-of-experts GPT: Switch load-balancing loss, ST-MoE router z-loss, grouped dispatch and a Triton grouped-GEMM kernel
+- [moe_from_scratch](https://github.com/aditii010/moe_from_scratch): Mixtral-style top-2 mixture-of-experts GPT with Switch load balancing, ST-MoE router z-loss, grouped dispatch and a Triton grouped-GEMM kernel
+- [multi_agent_debate](https://github.com/aditii010/multi_agent_debate): four LLM agents argue a decision out in a LangGraph state machine before a judge rules
 - [TensorTonic-Solutions](https://github.com/aditii010/TensorTonic-Solutions): Verified from-scratch solutions, including 1D and 2D convolution kernels in CUDA
 - [PodTutor](https://github.com/aditii010/PodTutor): Turns a PDF textbook into a two-voice tutoring podcast with RAG question answering, on local models
 - [NeuroStream](https://github.com/aditii010/NeuroStream--Real-Time-EEG-Signal-Attention-Visualizer-with-Flash-Attention): Patch transformer for streaming multichannel signals with fused SDPA attention on a T4
