@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Aditi Sikarwar, GPU and LLM systems engineer. I write the kernels, memory allocators and schedulers that make language models cheaper to run." src="assets/hero-light.svg" width="100%">
+  <img alt="Aditi Sikarwar, AI and GPU systems engineer. I write the kernels, memory allocators and schedulers that make language models cheaper to run." src="assets/hero-light.svg" width="100%">
 </picture>
 
 <p>
@@ -11,8 +11,7 @@
 </p>
 
 I work at the bottom of the AI stack: CUDA and Triton kernels, KV-cache memory, and the serving and training
-systems built on top of them. Every result below links to code you can rerun, and the experiments that did not go
-my way are reported next to the ones that did.
+systems built on top of them.
 
 ## Selected work
 
